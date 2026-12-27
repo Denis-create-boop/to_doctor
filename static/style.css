@@ -31,3 +31,9 @@
 .booking-confirm-dialog{margin:auto;position:fixed;inset:0;max-height:90vh;overflow:auto}.booking-confirm-dialog::backdrop{background:#173c3888}.receipt[hidden],.error[hidden]{display:none}.time input{inset:0;z-index:1}.time input:checked+span{background:#328475;color:#fff}
 
 #snils-display{font-variant-numeric:tabular-nums;letter-spacing:.04em}
+
+/* Portfolio navigation is available throughout the demo, including on mobile. */
+.nav nav a.portfolio-return{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;color:var(--accent);font-weight:650;white-space:nowrap;transition:background .18s,border-color .18s}
+.nav nav a.portfolio-return:hover{background:var(--soft);border-color:var(--accent)}
+@media(max-width:780px){.nav{flex-wrap:wrap}.nav nav{width:100%;flex-wrap:wrap;justify-content:space-between;gap:12px}}
+@media(max-width:600px){.nav nav a.portfolio-return{display:inline-flex}}
